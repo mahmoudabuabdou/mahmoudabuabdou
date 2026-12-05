@@ -3,10 +3,11 @@
 
 # Hi, I'm Mahmoud Abu Abdou 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Computer+Systems+Engineering+Student;Freelance+Web+Developer" alt="Developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Computer+Systems+Engineering+Student;Freelance+Web+Developer;Building+Modern+Web+Applications" alt="Developer introduction"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahmoudabuabdou.xo.je)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moh.aboabdo2006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahmoudabuabdou)
 
 </div>
 
@@ -14,14 +15,18 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full Stack Web Developer and a third-year Computer Systems Engineering student at Al-Azhar University - Gaza.
+I'm a Full Stack Web Developer and a third-year Computer Systems Engineering student at Al-Azhar University - Gaza, Palestine.
 
-I develop modern web applications and websites, combining frontend development, backend programming, and database management.
+I develop modern, responsive web applications by combining frontend development, backend programming, and database management.
 
-- 💻 Freelance Web Developer
+I'm passionate about building practical digital solutions with clean interfaces, reliable backend functionality, and a focus on security and performance.
+
+- 💻 Freelance Full Stack Web Developer
 - 🎓 Computer Systems Engineering Student
-- 🌍 Based in Palestine
-- 🚀 Passionate about web development
+- 🌍 Based in Khan Younis, Palestine
+- 🚀 Passionate about modern web development
+- 🔐 Interested in web security and performance
+- 📚 Continuously learning and improving my skills
 - 🤝 Open to freelance projects and collaborations
 
 ---
@@ -49,42 +54,159 @@ I develop modern web applications and websites, combining frontend development, 
 ### Development Tools
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🛒 Hidaya Store | Full Stack e-commerce website |
-| 💱 Currency Exchange | Business website for a currency exchange company |
-| 🌐 Personal Portfolio | Bilingual developer portfolio with an admin dashboard |
-| 💻 Personal Websites | Custom websites designed for individual clients |
+### 🌐 Personal Portfolio
+
+A modern bilingual full-stack portfolio website designed to showcase professional skills, projects, services, and freelance experience.
+
+**Key Features:**
+
+- Arabic and English language support
+- RTL and LTR layouts
+- Dark and light modes
+- Responsive design
+- Interactive animations
+- Content management system
+- Admin dashboard
+- Contact message management
+- Visitor statistics
+- CV download
+- SEO and sitemap support
+
+**Technologies:** PHP, MySQL, JavaScript, HTML5, CSS3
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahmoudabuabdou/personal-portfolio)
+[![Website](https://img.shields.io/badge/Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahmoudabuabdou.xo.je)
+
+---
+
+### 💱 Alhuda Exchange V2
+
+An Arabic-first currency exchange rate management system with a modern administrative dashboard, reporting tools, and role-based access control.
+
+**Key Features:**
+
+- Currency exchange rate management
+- Transfer rate management
+- Currency conversion calculator
+- Historical exchange rate charts
+- Automatic rate refresh
+- In-app update notifications
+- Excel report generation
+- Printable rate bulletins
+- PDF saving through browser printing
+- Database backup
+- Administrative activity logs
+- Employee account management
+- Dark and light modes
+- Responsive Arabic RTL interface
+
+**Technologies:** PHP, MySQL, JavaScript, HTML5, CSS3
+
+[![Source Code](https://img.shields.io/badge/Source_Code-087856?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahmoudabuabdou/alhuda-exchange)
+
+---
+
+### 🛒 Hidaya Store
+
+A full-stack e-commerce website developed to showcase products and support online store functionality.
+
+**Project Status:** Repository publication pending.
+
+---
+
+### 💻 Personal Websites
+
+Custom websites developed for individual clients, focusing on responsive layouts, usability, and professional visual presentation.
+
+---
+
+## 📋 Projects Overview
+
+| Project | Category | Repository |
+|---|---|---|
+| Personal Portfolio | Portfolio & CMS | [View Repository](https://github.com/mahmoudabuabdou/personal-portfolio) |
+| Alhuda Exchange V2 | Financial Rate Management | [View Repository](https://github.com/mahmoudabuabdou/alhuda-exchange) |
+| Hidaya Store | E-commerce | Coming Soon |
+| Personal Websites | Freelance Development | Not Published |
+
+---
+
+## 💼 Services
+
+- Custom Web Development
+- Full Stack Web Applications
+- E-commerce Website Development
+- Admin Dashboard Development
+- Content Management Systems
+- Responsive Web Design
+- Database Design and Management
+- Website Maintenance
+- Website Performance Optimization
 
 ---
 
 ## 🎯 Professional Interests
 
 - Full Stack Web Development
+- Software Engineering
 - Responsive Web Design
 - Database Management
 - Content Management Systems
-- Web Security and Performance
+- Web Application Security
+- Performance Optimization
+- UI/UX Design
+- Version Control
+- Scalable Web Applications
+
+---
+
+## 📚 Education
+
+**Al-Azhar University - Gaza**
+
+Computer Systems Engineering
+
+Third-year undergraduate student.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced PHP Development
+- Web Application Security
+- Software Architecture
+- Git and GitHub Workflows
+- Database Optimization
+- Professional Software Development Practices
 
 ---
 
 ## 📫 Let's Connect
 
-- Portfolio: [mahmoudabuabdou.xo.je](https://mahmoudabuabdou.xo.je)
-- Email: [moh.aboabdo2006@gmail.com](mailto:moh.aboabdo2006@gmail.com)
+I'm open to freelance opportunities, web development projects, and professional collaborations.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahmoudabuabdou.xo.je)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moh.aboabdo2006@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahmoudabuabdou)
 
 ---
 
 <div align="center">
 
 ### Building today. Improving tomorrow.
+
+**Code. Create. Learn. Improve.**
 
 ⭐ Thanks for visiting my profile!
 
