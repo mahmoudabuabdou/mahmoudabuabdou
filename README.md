@@ -115,11 +115,42 @@ An Arabic-first currency exchange rate management system with a modern administr
 
 ---
 
-### 🛒 Hidaya Store
+### 🎁 Hidaya Management System V1.2
 
-A full-stack e-commerce website developed to showcase products and support online store functionality.
+A full-stack Arabic retail management system developed for a real gift shop to manage daily business operations, sales, inventory, customers, reservations, and invoices through a unified administrative interface.
 
-**Project Status:** Repository publication pending.
+![Version](https://img.shields.io/badge/Version-1.2-2563EB?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=flat-square)
+![Database](https://img.shields.io/badge/Database-MySQL-4479A1?style=flat-square)
+
+**Key Features:**
+
+- Administrative dashboard
+- Point of Sale (POS)
+- Product and inventory management
+- Automatic stock updates
+- Low-stock alerts
+- Customer management
+- Customer search by name or phone number
+- Quick customer registration
+- Reservation management
+- Sales and transaction history
+- Professional invoice generation
+- PDF invoice downloads
+- A4 invoice printing
+- 80mm thermal receipt printing
+- WhatsApp invoice sharing with manual PDF attachment
+- Sales reports and statistics
+- Best-selling product reports
+- Employee account management
+- Role-based access control
+- Password hashing and CSRF protection
+- Modern responsive login interface
+- Arabic RTL support
+
+**Technologies:** PHP, MySQL, PDO, JavaScript, HTML5, CSS3
+
+[![Source Code](https://img.shields.io/badge/Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahmoudabuabdou/hidaya-management-system)
 
 ---
 
@@ -133,10 +164,10 @@ Custom websites developed for individual clients, focusing on responsive layouts
 
 | Project | Category | Repository |
 |---|---|---|
-| Personal Portfolio | Portfolio & CMS | [View Repository](https://github.com/mahmoudabuabdou/personal-portfolio) |
-| Alhuda Exchange V2 | Financial Rate Management | [View Repository](https://github.com/mahmoudabuabdou/alhuda-exchange) |
-| Hidaya Store | E-commerce | Coming Soon |
-| Personal Websites | Freelance Development | Not Published |
+| 🌐 Personal Portfolio | Portfolio & CMS | [View Repository](https://github.com/mahmoudabuabdou/personal-portfolio) |
+| 💱 Alhuda Exchange V2 | Financial Rate Management | [View Repository](https://github.com/mahmoudabuabdou/alhuda-exchange) |
+| 🎁 Hidaya Management System | POS & Retail Management | [View Repository](https://github.com/mahmoudabuabdou/hidaya-management-system) |
+| 💻 Personal Websites | Freelance Development | Not Published |
 
 ---
 
@@ -144,6 +175,9 @@ Custom websites developed for individual clients, focusing on responsive layouts
 
 - Custom Web Development
 - Full Stack Web Applications
+- Business Management Systems
+- Point of Sale (POS) Systems
+- Inventory Management Systems
 - E-commerce Website Development
 - Admin Dashboard Development
 - Content Management Systems
